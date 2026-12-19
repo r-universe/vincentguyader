@@ -8,6 +8,3 @@
 [submodule "tetraclasse"]
 	path = tetraclasse
 	url = https://github.com/cran/tetraclasse
-[submodule "ztype"]
-	path = ztype
-	url = https://github.com/cran/ztype
